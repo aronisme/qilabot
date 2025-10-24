@@ -1,8 +1,10 @@
 {
-  "version": 2,
+  "version": 3,
+  "buildCommand": "",
+  "outputDirectory": "",
   "functions": {
     "api/webhook.js": {
-      "runtime": "nodejs18.x"
+      "runtime": "nodejs20.x"
     }
   },
   "routes": [
